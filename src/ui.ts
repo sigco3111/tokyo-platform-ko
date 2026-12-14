@@ -14,17 +14,17 @@ const messages={
     compression:'圧縮テクスチャの表示には次の機能が必要です。',
     load:'駅のデータを読み込めませんでした。ページを再読み込みしてください。'
   },
-  en:{
-    controls:{reflectionTitle:'Water reflections',planar:'Planar'},
-    touch:{crouch:'Crouch',mute:'Mute',restart:'Restart',perf:'Stats'},
-    canvas:'Kōenji Station platform. Click to start. Look around with the mouse. Use WASD to move, Shift to walk faster, C to crouch, T to switch years, R to restart, M to mute, P to toggle stats, H to show controls, and Esc to release the mouse. In 2126, press F to switch water reflections.',
-    nowTitle:'Kōenji Station at 17:24 | Tokyo',futureTitle:'Kōenji Station in Summer 2126 | Tokyo',
-    now:'Present day',future:'100 years later',station:'Kōenji',forward:'Travel to 2126',back:'Back to 2026',
-    webgpu:'WebGPU could not start. Use a WebGPU-capable browser with hardware acceleration enabled.',
-    hdr:'This scene requires a GPU that supports HDR rendering.',
-    lost:'The graphics context was lost during startup. Reload the page to try again.',
-    compression:'Your GPU needs this feature to display compressed textures.',
-    load:'Could not load the station. Reload the page to try again.'
+  ko:{
+    controls:{reflectionTitle:'수면 반사',planar:'평면 반사'},
+    touch:{crouch:'웅크리기',mute:'음소거',restart:'처음부터',perf:'부하 표시'},
+    canvas:'고엔지역 승강장. 클릭해서 시작합니다. 마우스로 둘러봅니다. WASD로 이동, Shift로 빠르게 걷기, C로 웅크리기, T로 시대 전환, R로 처음부터, M으로 음소거, P로 부하 표시, H로 조작법 표시, Esc로 마우스를 놓습니다. 2126년에서는 F로 수면 반사를 전환합니다.',
+    nowTitle:'고엔지 17시 24분 | 도쿄',futureTitle:'고엔지 2126년의 여름 | 도쿄',
+    now:'현대',future:'100년 후',station:'고엔지',forward:'2126년으로',back:'현대로 돌아가기',
+    webgpu:'WebGPU를 시작할 수 없습니다. WebGPU를 지원하는 브라우저에서 하드웨어 가속을 켜 주세요.',
+    hdr:'이 장면에는 HDR 렌더링을 지원하는 GPU가 필요합니다.',
+    lost:'시작하는 동안 GPU와의 연결이 끊어졌습니다. 페이지를 새로고침해 주세요.',
+    compression:'압축 텍스처를 표시하려면 GPU가 이 기능을 지원해야 합니다.',
+    load:'역 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.'
   }
 }
 
@@ -52,7 +52,7 @@ export function stationUI(startInFuture:boolean){
   const returnHint=document.getElementById('returnHint')!
   const loading=document.getElementById('loading')!
   const line=loading.querySelector<HTMLElement>('.line')!
-  let text=messages.en
+  let text=messages.ko
   let age=startInFuture?1:0, future=startInFuture, finish=0
   let crossed=startInFuture
   let failure:StartupError | 'load' | undefined
@@ -85,7 +85,7 @@ export function stationUI(startInFuture:boolean){
   }
 
   function localize(){
-    text=document.documentElement.lang==='ja'?messages.ja:messages.en
+    text=document.documentElement.lang==='ja'?messages.ja:messages.ko
     for(const [id,label] of Object.entries(text.controls))document.getElementById(id)!.textContent=label
     btnCrouch.setAttribute('aria-label',text.touch.crouch)
     btnMute.setAttribute('aria-label',text.touch.mute)
