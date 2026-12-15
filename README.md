@@ -1,8 +1,8 @@
 # 고엔지역 (Kōenji Station) 한국어판
 
-[![2026년과 2126년의 고엔지역을 대비한 표지 일러스트](docs/images/koenji-cover.jpg)](https://sigco3111.github.io/tokyo-platform-ko/)
+[![2126년 고엔지역의 실제 게임 화면](docs/images/koenji-cover.jpg)](https://sigco3111.github.io/tokyo-platform-ko/)
 
-*두 시대의 분위기를 담은 표지 일러스트입니다. 게임 캡처는 아닙니다.*
+*2126년 고엔지역의 실제 플레이 화면 캡처입니다.*
 
 **[2026년에서 시작](https://sigco3111.github.io/tokyo-platform-ko/)** · **[2126년에서 시작](https://sigco3111.github.io/tokyo-platform-ko/?year=2126)**
 
