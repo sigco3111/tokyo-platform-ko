@@ -1,22 +1,38 @@
 # 고엔지역 (Kōenji Station) 한국어판
 
-2026년 해 질 녘의 도쿄 고엔지역, 또는 2126년 여름의 고엔지역을 걸어 보세요.
+[![2026년과 2126년의 고엔지역을 대비한 표지 일러스트](docs/images/koenji-cover.jpg)](https://sigco3111.github.io/tokyo-platform-ko/)
 
-[플레이](https://sigco3111.github.io/tokyo-platform-ko/) · [2126년에서 시작](https://sigco3111.github.io/tokyo-platform-ko/?year=2126)
+*두 시대의 분위기를 담은 표지 일러스트입니다. 게임 캡처는 아닙니다.*
 
-클릭으로 시작합니다. **WASD** 이동, **마우스** 둘러보기, **T** 시대 전환.
+**[2026년에서 시작](https://sigco3111.github.io/tokyo-platform-ko/)** · **[2126년에서 시작](https://sigco3111.github.io/tokyo-platform-ko/?year=2126)**
 
-2126년에서는 **F**로 수면 반사를 SSR과 평면 방식으로 전환합니다.
+도쿄 JR 고엔지역을 1인칭으로 걷는 Three.js 웹 체험입니다. 2026년 해 질 녘의 플랫폼을 먼저 걸어보고, 같은 자리에서 2126년 여름으로 넘어가 빛과 물, 주변 풍경이 어떻게 달라졌는지 비교해 보세요. 점수나 전투 없이 공간을 천천히 둘러보는 작품입니다.
 
-## 이 저장소안내
+## 조작법
 
-[norio/tokyo-platform](https://github.com/norio/tokyo-platform)을 한국어로 옮긴 비공식 번역판입니다. 원작의 커밋 기록을 그대로 보존하고 그 위에 한국어화 커밋을 더했습니다. UI와 안내 문구가 한국어이며, 브라우저 언어가 일본어이면 원래의 일본어 UI가 표시됩니다. 역내 표지는 실제 JR 역과 같은 일본어·중국어·한국어·영어 병기라 원작 그대로 두었습니다.
+| 조작 | 키 / 입력 |
+| --- | --- |
+| 시작 / 시점 | 화면 클릭 후 마우스 이동 |
+| 이동 / 빠르게 걷기 / 웅크리기 | `W` `A` `S` `D` / `Shift` / `C` |
+| 2026년 ↔ 2126년 전환 | `T` |
+| 수면 반사 비교 (2126년) | `F`, 화면 공간 반사(SSR)와 평면 반사 전환 |
+| 조작 안내 / 음소거 / 처음 위치로 | `H` / `M` / `R` |
 
-Node.js 24와 WebGL 2를 지원하는 데스크톱 브라우저로 로컬에서 실행할 수 있습니다.
+**실행 환경:** WebGPU와 하드웨어 가속을 지원하는 브라우저가 필요합니다. 시작 화면에 WebGPU 오류가 뜨면 브라우저 설정에서 그래픽 가속을 확인해 주세요. WebGL 2만 지원하는 환경에서는 실행되지 않습니다.
+
+## 로컬에서 실행
+
+Node.js 24를 권장합니다. 저장소를 내려받은 뒤 아래 명령을 실행하고 터미널에 표시된 주소를 엽니다.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-원작: [norio/tokyo-platform](https://github.com/norio/tokyo-platform) · [MIT 라이선스](LICENSE) · [CC0 애셋 크레딧](CREDITS.md)
+배포용 빌드는 `npm run build`로 만듭니다.
+
+## 한국어판과 원작
+
+로딩 화면, 조작 안내, 시대 전환 UI에 한국어를 적용했습니다. 브라우저 언어가 일본어이면 원래 일본어 UI가 표시됩니다. 역 안에 놓인 일본어·중국어·한국어·영어 병기 표지는 원작 그대로입니다.
+
+원작: [norio/tokyo-platform](https://github.com/norio/tokyo-platform) · [MIT 라이선스](LICENSE) · [소재 크레딧](CREDITS.md)
